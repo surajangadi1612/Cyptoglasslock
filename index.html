@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AES-GCM Encryption/Decryption</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>AES-GCM Web Crypto Tool</h1>
+        
+        <label for="message">Message</label>
+        <textarea id="message" placeholder="Enter text to encrypt/decrypt"></textarea>
+
+        <label for="key">Secret Key</label>
+        <input type="text" id="key" placeholder="Enter secret key">
+
+        <div class="button-group">
+            <button id="encryptBtn">Encrypt</button>
+            <button id="decryptBtn">Decrypt</button>
+        </div>
+
+        <label for="output">Output</label>
+        <textarea id="output" readonly placeholder="Result will appear here"></textarea>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
